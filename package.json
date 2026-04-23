@@ -1,0 +1,30 @@
+{
+  "name": "youtube-pip-subtitle",
+  "description": "Browser extension that shows YouTube subtitles inside Document Picture-in-Picture windows.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint \"src/**/*.{ts,tsx}\" manifest.config.ts vite.config.ts",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" manifest.config.ts vite.config.ts"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0",
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^25.6.0",
+    "@typescript-eslint/eslint-plugin": "^8.14.0",
+    "@typescript-eslint/parser": "^8.48.1",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.0"
+  }
+}
